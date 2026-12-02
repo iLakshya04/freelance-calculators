@@ -1,26 +1,32 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>EMI calculator</title><meta name="description" content="Work out the monthly instalment and total interest on a reducing-balance loan."><style>:root{color-scheme:light dark;--bg:#f4f6f5;--fg:#13201d;--mut:#586864;--card:#fff;--line:#dde5e2;--ac:#0a7a66;--soft:#e4f3ef;--panel:#0c3b33;--onpanel:#f1fbf8;--dim:#9fd3c6;--shadow:0 1px 2px #0c3b330f,0 8px 24px #0c3b3312}
+<title>EMI calculator: monthly instalment and total interest (₹)</title><meta name="description" content="Work out the monthly instalment and total interest on a reducing-balance loan.">
+<link rel="canonical" href="https://ilakshya04.github.io/freelance-calculators/emi-calculator.html"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230a7a66'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='white'>%E2%82%B9</text></svg>">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Freelance Calculators">
+<meta property="og:title" content="EMI calculator: monthly instalment and total interest (₹)"><meta property="og:description" content="Work out the monthly instalment and total interest on a reducing-balance loan.">
+<meta property="og:url" content="https://ilakshya04.github.io/freelance-calculators/emi-calculator.html"><meta property="og:image" content="https://ilakshya04.github.io/freelance-calculators/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><style>:root{color-scheme:light dark;--bg:#f4f6f5;--fg:#13201d;--mut:#586864;--card:#fff;--line:#dde5e2;--ac:#0a7a66;--soft:#e4f3ef;--panel:#0c3b33;--onpanel:#f1fbf8;--dim:#9fd3c6;--shadow:0 1px 2px #0c3b330f,0 8px 24px #0c3b3312}
 @media(prefers-color-scheme:dark){:root{--bg:#0d1211;--fg:#e9efed;--mut:#9aaba6;--card:#161d1c;--line:#273230;--ac:#5fd6bd;--soft:#14302a;--panel:#123f36;--shadow:none}}
 *{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
 a{color:var(--ac);text-underline-offset:3px}.wrap{max-width:960px;margin:auto;padding:0 20px}
 header{background:var(--card);border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:10px;padding-top:14px;font-weight:700;font-size:1.05rem;color:var(--fg);text-decoration:none}
 .brand b{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--ac);color:var(--card);font-size:1.15rem}
-nav{display:flex;gap:8px;overflow-x:auto;padding:12px 0}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:12px 0}
 nav a{white-space:nowrap;padding:5px 13px;border-radius:99px;border:1px solid var(--line);color:var(--mut);text-decoration:none;font-size:.9rem}
 nav a:hover{border-color:var(--ac);color:var(--ac)}nav a[aria-current]{background:var(--ac);border-color:var(--ac);color:var(--card);font-weight:600}
 main.wrap{padding-top:36px;padding-bottom:48px}h1{font-size:clamp(1.8rem,5vw,2.7rem);line-height:1.12;letter-spacing:-.025em;margin:0 0 10px;max-width:18em}
 .lead{font-size:1.1rem;color:var(--mut);margin:0 0 28px;max-width:38em}h2{font-size:1.25rem;letter-spacing:-.01em;margin:36px 0 10px}
-.tool{display:grid;grid-template-columns:1fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}
 .in{padding:24px}.res{background:var(--panel);color:var(--onpanel);padding:24px}
 label{display:block;margin:0 0 14px;font-size:.88rem;font-weight:600;color:var(--mut)}
-input,select{display:block;width:100%;margin-top:6px;padding:12px 14px;font:500 1.05rem system-ui,sans-serif;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:12px}
+input,select{display:block;width:100%;margin-top:6px;padding:12px 14px;font:500 1.05rem system-ui,sans-serif;background:var(--bg);color:var(--fg);border:1px solid var(--mut);border-radius:12px}
 input:focus,select:focus{outline:2px solid var(--ac);outline-offset:1px;border-color:transparent}
 output{display:flex;flex-direction:column;font-variant-numeric:tabular-nums}
-.row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-top:1px solid #ffffff1f}
-.row span{color:var(--dim);font-size:.92rem}.row strong{text-align:right;font-size:1.1rem}
-.row.main{order:-1;flex-direction:column;gap:2px;border:0;padding:0 0 18px}.row.main strong{text-align:left;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;letter-spacing:-.02em}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;padding:12px 0;border-top:1px solid #ffffff1f}
+.row span{color:var(--dim);font-size:.92rem}.row strong{text-align:right;font-size:1.1rem;margin-left:auto;max-width:100%;overflow-wrap:anywhere}
+.row.main{order:-1;flex-direction:column;flex-wrap:nowrap;gap:2px;border:0;padding:0 0 18px}.row.main strong{text-align:left;margin-left:0;font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.15;letter-spacing:-.02em}
 .note{margin:0;padding:12px 0;border-top:1px solid #ffffff1f}
 article{max-width:42em}article li{margin-bottom:8px}.formula{background:var(--soft);border-radius:14px;padding:2px 18px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
@@ -30,8 +36,8 @@ article{max-width:42em}article li{margin-bottom:8px}.formula{background:var(--so
 .promo{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:36px;padding:22px 24px;border-radius:18px;background:var(--soft)}
 .promo small{display:block;color:var(--mut)}.btn{background:var(--ac);color:var(--card);padding:11px 20px;border-radius:12px;text-decoration:none;font-weight:600}
 footer{border-top:1px solid var(--line);color:var(--mut);font-size:.9rem;padding:22px 0}footer a{margin-right:16px}
-@media(max-width:700px){.tool{grid-template-columns:1fr}.in,.res{padding:20px}main.wrap{padding-top:24px}}</style></head>
-<body><header><div class="wrap"><a class="brand" href="index.html"><b aria-hidden="true">₹</b>Freelance Calculators</a><nav><a href="index.html">Home</a><a href="gst-calculator.html">GST</a><a href="late-fee-calculator.html">Late fee</a><a href="hourly-rate-calculator.html">Hourly rate</a><a href="discount-calculator.html">Discount</a><a href="margin-markup-calculator.html">Margin</a><a href="emi-calculator.html" aria-current="page">EMI</a><a href="percentage-calculator.html">Percentage</a><a href="invoice-due-date-calculator.html">Due date</a></nav></div></header>
+@media(max-width:700px){.tool{grid-template-columns:minmax(0,1fr)}.in,.res{padding:20px}main.wrap{padding-top:24px}}</style></head>
+<body><header><div class="wrap"><a class="brand" href="./"><b aria-hidden="true">₹</b>Freelance Calculators</a><nav><a href="./">Home</a><a href="gst-calculator.html">GST</a><a href="late-fee-calculator.html">Late fee</a><a href="hourly-rate-calculator.html">Hourly rate</a><a href="discount-calculator.html">Discount</a><a href="margin-markup-calculator.html">Margin</a><a href="emi-calculator.html" aria-current="page">EMI</a><a href="percentage-calculator.html">Percentage</a><a href="invoice-due-date-calculator.html">Due date</a></nav></div></header>
 <main class="wrap"><h1>EMI calculator</h1>
 <p class="lead">Work out the monthly instalment and total interest on a reducing-balance loan.</p>
 <div class="tool"><div class="in"><label>Loan amount (₹)<input id="p" type="number" inputmode="decimal" min="0" step="any" value="100000"></label><label>Interest per year (%)<input id="rate" type="number" inputmode="decimal" min="0" step="any" value="12"></label><label>Tenure (months)<input id="n" type="number" inputmode="decimal" min="0" step="any" value="12"></label></div><div class="res"><output id="out" aria-live="polite"></output></div></div>
@@ -41,10 +47,10 @@ function calc(){const p=v("p"),r=v("rate")/1200,n=Math.floor(v("n"));if(!n)retur
 const emi=r?p*r/-Math.expm1(-n*Math.log1p(r)):p/n,total=emi*n;
 return `Monthly EMI ${money(emi)}\nTotal interest ${money(Math.max(0,total-p))}\nTotal repaid ${money(total)}\nFirst month: interest ${money(p*r)}, principal ${money(emi-p*r)}`}
 const MAIN=0;
-function run(){const o=document.getElementById("out");o.textContent="";calc().split("\n").forEach((line,i)=>{
+function run(){const o=document.getElementById("out");o.textContent="";calc().split("\n").forEach((line,i,all)=>{
 const m=line.match(/^(.+?) = ([\d,.]+)$/)||line.match(/^(.*[^ ,]) (₹-?[\d,.]+|-?[\d,.]+%|\d+|\d{1,2} \w{3} \d{4} \(\w+\))$/);
 const el=document.createElement(m&&(line.match(/₹/g)||[]).length<2?"div":"p");
-if(el.tagName==="P"){el.className="note";el.textContent=line}else{el.className=i===MAIN?"row main":"row";
+if(el.tagName==="P"){el.className="note";el.textContent=line}else{el.className=i===(MAIN===-2?all.length-1:MAIN)?"row main":"row";
 for(const [tag,text] of [["span",m[1].replace(/:$/,"")],["strong",m[2]]]){const c=document.createElement(tag);c.textContent=text;el.append(c," ")}}
 o.append(el)})}
 document.querySelectorAll("input,select").forEach(e=>e.addEventListener("input",run));run();
