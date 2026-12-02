@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ilakshya04.github.io/freelance-calculators/sitemap.xml
